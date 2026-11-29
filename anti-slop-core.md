@@ -1,7 +1,7 @@
 ---
 name: anti-slop-core
-version: 1.6.1-public.1
-dated: 2026-11-23
+version: 1.7.0-public.1
+dated: 2026-11-29
 tracking: internal anti-slop-core at LATEST (operator ruling 2026-11-05: the public
   edition tracks the internal canonical file continuously, not at version boundaries;
   the internal canonical file is private)
@@ -57,10 +57,12 @@ Lexical bans are the easy half. These are not:
   have read it.
 - **Over-signposting** — "let's dive in," "here's what you need to know." The structure
   should be felt, not announced.
-- **"Not just X, it's Y" as a reflex** — the shape that inflates whatever follows.
-  Once is rhetoric; every other paragraph is a tic.
+- **"Not just X, it's Y" as a reflex (a.k.a. the DiGiorno construct)** — the shape that
+  inflates whatever follows, named after the pizza slogan *"It's not delivery, it's
+  DiGiorno."* Once is rhetoric; every other paragraph is a tic.
   > "It's not just a tool, it's a collaborator." → "It plays a bar, you answer it."
-  (Cataloged as a stereotypical AI sign by Wikipedia's guide.)
+  (Cataloged as a stereotypical AI sign by Wikipedia's guide; the "DiGiorno construct"
+  name is featured in Marcus Olang's *New York Times Opinion* video.)
 - **The automatic trio** — three items where two would do, the third added for the
   rhythm, not the content. (Same guide: "LLMs overuse the rule of three.")
   > "The rewrite is faster, clearer, and more robust." What does robust add that faster
@@ -261,7 +263,7 @@ Scan the draft against C1–C6, flagging clusters. Before handing it to someone,
 sender checks too. Then ask the humanizer's question:
 **"What still makes this obviously AI?"** Rewrite that; don't just trim it.
 
-**False-positive guards — do not strip good writing down to blandness.** Keep real human signals: specific hard-to-fabricate detail, mixed feelings, dated references, a self-correction, or a genuinely earned em-dash or three-part list. When a device is earned by the thought, leave it in. Stripping good prose down to blandness still triggers AI detectors: GPTZero's own guidance names smooth, uniform, style-guide-conforming prose as what gets human writing flagged, and Liang et al. showed detectors misfire hardest on non-native English writers (61.3% of TOEFL essays falsely flagged). Writing flat, defensive prose out of detector fear is worse than leaving a tell in.
+**False-positive guards — do not strip good writing down to blandness.** Keep real human signals: specific hard-to-fabricate detail, mixed feelings, dated references, a self-correction, or a genuinely earned em-dash or three-part list. When a device is earned by the thought, leave it in. Stripping good prose down to blandness still triggers AI detectors: GPTZero's own guidance names smooth, uniform, style-guide-conforming prose as what gets human writing flagged, and Liang et al. showed detectors misfire hardest on non-native English writers (61.3% of TOEFL essays falsely flagged). Formal Commonwealth English is an everyday human register too: Marcus Olang' documents how British colonial schooling drilled balanced transitions and words like *delve* into Kenyan students, Kenyan RLHF workers were later paid to rate model completions against that formal standard, and detectors and "AI humanizers" now penalize those same writers for sounding like a chatbot. Do not treat formal Commonwealth vocabulary on its own as a machine tell, and do not flatten prose out of detector fear.
 
 ---
 
@@ -336,6 +338,7 @@ nobody has to pretend certainty the record doesn't have.
 - Kobak et al., [Delving into LLM-assisted writing](https://arxiv.org/abs/2406.07016) (Science Advances) · Juzek & Ward, [Why Does ChatGPT 'Delve' So Much?](https://aclanthology.org/2025.coling-main.426/) (COLING 2025) — the excess-vocabulary measurement in C2
 - Reinhart et al., [Do LLMs write like humans?](https://www.pnas.org/doi/10.1073/pnas.2422455122) (PNAS 2025) — per-model stylistic signatures, the ground for the quirks catalog
 - Liang et al., [GPT detectors are biased against non-native English writers](https://arxiv.org/abs/2304.02819) — the false-positive guard
+- Marcus Olang', [*What Does It Actually Mean to Write 'Like a Human'?*](https://www.youtube.com/watch?v=RaDAoaHBmos) (*New York Times Opinion* video, 2026-11-22; expanded from [*I'm Kenyan. I Don't Write Like ChatGPT. ChatGPT Writes Like Me.*](https://marcusolang.substack.com/p/im-kenyan-i-dont-write-like-chatgpt), 2025-07-08) — how British colonial schooling drilled formal Commonwealth English (*delve*, explicit transitions, three-part rhythms) into Kenyan classrooms, how outsourced Kenyan RLHF raters rewarded that standard, and how AI detectors and commercial "humanizers" now penalize those writers; also features "the DiGiorno construct" (*"It's not delivery, it's DiGiorno"*) as a plain name for C1's `"not just X, it's Y"` pattern. Empirical boundary: Juzek & Ward (COLING 2025, above) confirmed fine-tuning/RLHF rather than pretraining corpora drives focal-word spikes like *delve* and noted time-pressed RLHF raters plausibly rely on formal polish as a fast quality proxy, though proprietary RLHF datasets remain closed so rater dialect cannot yet be isolated from general rater formality preference.
 - Russell, Karpinska & Iyyer, [People who frequently use ChatGPT for writing tasks are accurate and robust detectors of AI-generated text](https://arxiv.org/abs/2501.15654) (ACL 2025) — expert human readers misclassified only 1 of 300 articles (even after paraphrasing and humanization) by spotting formulaic sentence and document structures, including vaguely upbeat conclusions, alongside AI vocabulary; [Pangram](https://www.pangram.com/blog/how-does-ai-detection-work) (which documents uniform paragraph organization, sentence structure, and monotonous rhythm among its signals, though the ACL study does not isolate Pangram's internal feature weights) was the only automatic detector to match them
 - [GPTZero](https://gptzero.me/news/how-ai-detectors-work/) on perplexity and burstiness, plus Kim et al., [Threads of Subtlety: Detecting Machine-Generated Texts Through Discourse Motifs](https://aclanthology.org/2024.acl-long.298/) (ACL 2024) on sentence- and paragraph-level discourse structure — the measured ground behind C1's cadence and paragraph-shape rules
 - Folta, [LitHub](https://lithub.com/heres-a-handy-guide-to-help-you-spot-ai-writing/) — the "sanded down into a blurry, generic sketch" framing behind the one idea
@@ -344,6 +347,13 @@ nobody has to pretend certainty the record doesn't have.
 - [Plagiarism Today](https://www.plagiarismtoday.com/2025/06/26/em-dashes-hyphens-and-spotting-ai-writing/) — the informal cross-model em-dash test
 
 ## Changelog
+
+- **1.7.0-public.1** (2026-11-29) — minor: C1's `"Not just X, it's Y"` rule gains **the
+  DiGiorno construct** (*"It's not delivery, it's DiGiorno"*) as a plain-English alias;
+  the false-positive guard and Sources add Marcus Olang's *New York Times Opinion* video
+  and Substack essay on formal Commonwealth English, outsourced Kenyan RLHF rating, and
+  detector/humanizer bias alongside Juzek & Ward's (COLING 2025) RLHF empirical boundary.
+  No existing constraint or ideal changed meaning.
 
 - **1.6.1-public.1** (2026-11-23) — patch: rewrote the README pitch, "The one idea to
   hold," the C5 opening, and the self-audit guard in plain sentences after review caught

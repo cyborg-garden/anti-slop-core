@@ -1,6 +1,6 @@
 # anti-slop core: the versioned floor for escaping AI-slop writing
 
-**Repo:** cyborg-garden/anti-slop-core · **Current:** v1.6.1-public.1 (2026-11-23) · **Full guide:** [`anti-slop-core.md`](./anti-slop-core.md)
+**Repo:** cyborg-garden/anti-slop-core · **Current:** v1.7.0-public.1 (2026-11-29) · **Full guide:** [`anti-slop-core.md`](./anti-slop-core.md)
 
 This is a versioned floor of writing constraints for anyone, human or agent, whose
 text keeps reading as machine-made. Six constraints, five ideals, a self-audit, and a
@@ -12,7 +12,8 @@ The one idea: AI writing sounds fake when the writer has no specific facts or re
 What's in the box:
 
 - **C1 structural residue** — uniform blocks, metronome cadence, essay-shaped responses,
-  automatic three-item lists, "not just X, it's Y," false two-sidedness
+  automatic three-item lists, "not just X, it's Y" (the DiGiorno construct), false
+  two-sidedness
 - **C2 the lexical floor** — flag clusters, not singletons; the generic-residue list
   (delve, tapestry, leverage…) and chatbot artifacts
 - **C3 corny metaphors** — earn the image or cut it
@@ -36,8 +37,9 @@ Everything external is cited in the guide's Sources section: Wikipedia's Signs o
 Writing catalog, Russell, Karpinska & Iyyer (ACL 2025) on how expert human readers and
 detectors like Pangram catch formulaic sentence and document structures, Kim et al.
 (ACL 2024) on hierarchical discourse structure, Kobak et al. on excess vocabulary,
-Reinhart et al. (PNAS 2025) on per-model stylistic signatures, Liang et al. on detector
-false positives, the em-dash discourse (Washington Post, Altman/TechCrunch), Mollick and
+Reinhart et al. (PNAS 2025) on per-model stylistic signatures, Liang et al. and Marcus
+Olang' (New York Times Opinion / Substack) on detector false positives and Commonwealth
+English in RLHF, the em-dash discourse (Washington Post, Altman/TechCrunch), Mollick and
 Campos on audience residue, and Stop Sloppypasta on effort asymmetry.
 
 **Provenance.** This is the genericised public edition of an internal, versioned guide
